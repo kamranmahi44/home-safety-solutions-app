@@ -1,0 +1,4 @@
+https://github.com/kamranmahi44/home-safety-solutions-app.git
+git remote add origin https://github.com/kamranmahi44/home-safety-solutions-app.git
+git branch -M main
+git push -u origin main
